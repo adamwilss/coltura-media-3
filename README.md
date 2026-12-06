@@ -2,10 +2,11 @@
 
 Reels for Instagram trials and Vivarium, served at https://adamwilss.github.io/coltura-media-3/<file>. Started 5 Dec 2026 because coltura-media-2 is over the GitHub Pages size limit. Keep this site under ~1 GB (about 35 films), then start coltura-media-4.
 
-## Files (5 Dec 2026)
+## Files (5-6 Dec 2026)
 
 - `ww-pipe-burst.mp4` / `.jpg`: Web Wonders "pipe burst", v1.
 - `ww-pipe-burst-v2.mp4` / `.jpg`: v2 (George narrates, smooth camera).
 - `ww-pipe-burst-v3.mp4` / `.jpg`: v3 (new hook "The best plumber in town is parked right outside.", clearer Custard with the phone low, captions on a lower-middle plate instead of a top band).
 - `claude-late-for-work.mp4` / `.jpg`, `claude-late-look-test.mp4` / `.jpg`: the Claude-late-for-work film and its look test.
 - `dave-song-v1.mp3`: audio for Adam to hear.
+- `claude-late-look-test-v2.mp4` / `.jpg` (6 Dec): the v2 look test for Claude-late-for-work (Adam's comment 237: Pixar quality, textures, realistic light, Spielberg pacing): the note close-up, 5.3 s, EEVEE raytraced at full 1080x1920.
