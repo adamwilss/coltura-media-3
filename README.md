@@ -10,3 +10,4 @@ Reels for Instagram trials and Vivarium, served at https://adamwilss.github.io/c
 - `claude-late-for-work.mp4` / `.jpg`, `claude-late-look-test.mp4` / `.jpg`: the Claude-late-for-work film and its look test.
 - `dave-song-v1.mp3`: audio for Adam to hear.
 - `claude-late-look-test-v2.mp4` / `.jpg` (6 Dec): the v2 look test for Claude-late-for-work (Adam's comment 237: Pixar quality, textures, realistic light, Spielberg pacing): the note close-up, 5.3 s, EEVEE raytraced at full 1080x1920.
+- `claude-late-for-work-v2.mp4` / `.jpg` (6 Dec): Claude-late-for-work v2 for Adam's comment 237 (a sculpted, textured, raytraced Claude, Spielberg pacing, a new turn in the rain, an orchestral score); 60.3 s.
