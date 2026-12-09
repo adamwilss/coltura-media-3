@@ -13,3 +13,4 @@ Reels for Instagram trials and Vivarium, served at https://adamwilss.github.io/c
 - `claude-late-for-work-v2.mp4` / `.jpg` (6 Dec): Claude-late-for-work v2 for Adam's comment 237 (a sculpted, textured, raytraced Claude, Spielberg pacing, a new turn in the rain, an orchestral score); 60.3 s.
 - `coltura-sigil-launch-v3.mp4` / `.jpg` (8 Dec): Adam's sigil launch film remade at 1080x1920 ("remake this video for me but better quality"): his gecko photos, the forehead spot morphs into the sigil, vector pattern, code-made score. Source: ~/VideoScratch/sigil-launch-v3.
 - `coltura-logo-launch-9x16.mp4` / `.jpg` (9 Dec): the new-logo launch film for kitchen & bathroom fitters (marble, zellige, Custard, his nose spot becomes the A). For Vivarium Docs; not a trial. Source: ~/VideoScratch/coltura-origin.
+- `coltura-logo-launch-16x9.mp4` / `.jpg` (9 Dec): the 16:9 cut of the logo launch film.
