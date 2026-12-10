@@ -16,3 +16,4 @@ Reels for Instagram trials and Vivarium, served at https://adamwilss.github.io/c
 - `coltura-logo-launch-16x9.mp4` / `.jpg` (9 Dec): the 16:9 cut of the logo launch film.
 - `coltura-logo-evolution-9x16.mp4` / `.jpg` (9 Dec): 3D logo evolution film: gecko mark, red C sigil, rounded mark, soft-peak sigil, then COLTURA + niche line. For Vivarium Docs; not a trial. Source: ~/VideoScratch/logo-evolution.
 - `coltura-logo-evolution-16x9.mp4` / `.jpg` (9 Dec): the 16:9 cut of the 3D logo evolution film.
+- `coltura-logo-story-9x16.mp4` / `.jpg` (10 Dec): the origin story of the logo: Adam's photo, the spot on Custard's nose lifts off as the soft-peak mark, then COLTURA. For Vivarium Docs; not a trial. Source: ~/VideoScratch/logo-story.
