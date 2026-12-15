@@ -19,3 +19,5 @@ Reels for Instagram trials and Vivarium, served at https://adamwilss.github.io/c
 - `coltura-logo-story-9x16.mp4` / `.jpg` (10 Dec): the origin story of the logo: Adam's photo, the spot on Custard's nose lifts off as the soft-peak mark, then COLTURA. For Vivarium Docs; not a trial. Source: ~/VideoScratch/logo-story.
 - `coltura-logo-story-16x9.mp4` / `.jpg` (10 Dec): the 16:9 cut of the story of the mark.
 - `custard-iterations-1212/` (12 Dec): Custard design iteration sheets (current + 6 iterations, PNG) for Vivarium Docs. Source: ~/VideoScratch/pixel-catalogue/films/ww-kit/custard-lab.
+- `om-knb-brand-film.mp4` / `.jpg` (15 Dec): Holm & Grout, a concept brand film for a made-up Leeds kitchen and bathroom fitter, made by Claude with OpenMotion's local engine and composited onto a laptop as if filmed on a phone (Adam: "Make me one like tgis on openmotion"). 9:16, 42 s. Source: ~/VideoScratch/om-knb-brand-film.
+- `om-knb-brand-film-16x9.mp4` / `.jpg` (15 Dec): the 16:9 film itself (what plays on the laptop).
